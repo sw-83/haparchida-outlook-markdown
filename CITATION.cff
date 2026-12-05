@@ -5,6 +5,14 @@ type: software
 version: "0.9.1"
 date-released: "2026-12-05"
 license: MIT
+doi: "10.5281/zenodo.24875145"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24875145"
+    description: "Concept DOI: all versions, resolves to the latest version."
+  - type: doi
+    value: "10.5281/zenodo.24875146"
+    description: "Versioned DOI for version 0.9.1."
 authors:
   - family-names: "Won"
     given-names: "Sunnam"

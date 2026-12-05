@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## Unreleased
+
+### Added
+- Zenodo DOI `10.5281/zenodo.24875145` (all versions) in `CITATION.cff` and as a badge in the README. Version 0.9.1 has the DOI `10.5281/zenodo.24875146`.
+
 ## 0.9.1 (2026-12-05)
 
 Metadata release for archiving on Zenodo. The macro's behaviour is unchanged; it has still not been run in Outlook on Windows.
