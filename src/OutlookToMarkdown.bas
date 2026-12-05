@@ -20,7 +20,7 @@ Attribute VB_Name = "OutlookToMarkdown"
 ' file passes through git or another editor. Write them as ChrW() codes,
 ' e.g. ChrW(228) for a-umlaut, ChrW(252) for u-umlaut.
 '
-' Version 0.9.0 - SPDX-License-Identifier: MIT - see LICENSE and README.md
+' Version 0.9.1 - SPDX-License-Identifier: MIT - see LICENSE and README.md
 '==============================================================================
 Option Explicit
 
@@ -59,7 +59,7 @@ Private Const CONFIRM_ABOVE As Long = 200
 
 '======================== END OF CONFIG (settings) =============================
 
-Private Const MACRO_VERSION As String = "0.9.0"
+Private Const MACRO_VERSION As String = "0.9.1"
 Private Const APP_TITLE As String = "Outlook to Markdown"
 Private Const APP_KEY As String = "OutlookToMarkdown"
 Private Const MAX_PATH_LEN As Long = 240

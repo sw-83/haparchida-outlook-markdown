@@ -2,7 +2,7 @@
 
 A lightweight, self-contained VBA macro for **classic Outlook on Windows** that exports selected emails into clean, structured Markdown notes (one `.md` file per email, with a YAML front-matter header). Built for [Obsidian](https://obsidian.md), plain Markdown vaults, and local AI/RAG workflows.
 
-> **Status: version 0.9.0 (pre-release).** Developed with AI assistance and verified through static VBA inspection, helper-logic unit tests, and automated release audits. This version has not yet been executed live inside Windows Outlook — run `OMD_SelfTest` first and please report any issues.
+> **Status: version 0.9.1 (pre-release).** Developed with AI assistance and verified through static VBA inspection, helper-logic unit tests, and automated release audits. This version has not yet been executed live inside Windows Outlook — run `OMD_SelfTest` first and please report any issues.
 
 ---
 
@@ -196,4 +196,4 @@ See [CHANGELOG.md](CHANGELOG.md) for version history.
 
 - **Citation:** Use GitHub's **Cite this repository** button (backed by [`CITATION.cff`](CITATION.cff)).
 - **Security & Privacy Reporting:** See [`SECURITY.md`](SECURITY.md).
-- **Issues & Contributions:** Bug reports (especially live Windows Outlook test reports for `0.9.0`) and pull requests are welcome via GitHub Issues. Keep `src/OutlookToMarkdown.bas` plain ASCII with Windows CRLF line endings.
+- **Issues & Contributions:** Bug reports (especially live Windows Outlook test reports for `0.9.1`) and pull requests are welcome via GitHub Issues. Keep `src/OutlookToMarkdown.bas` plain ASCII with Windows CRLF line endings.

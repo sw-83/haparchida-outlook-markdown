@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented in this file.
 
+## 0.9.1 (2026-12-05)
+
+Metadata release for archiving on Zenodo. The macro's behaviour is unchanged; it has still not been run in Outlook on Windows.
+
+### Changed
+- Repository renamed from `Outlook_Markdown.macro` to `haparchida-outlook-markdown`.
+- `CITATION.cff` now names the author with an ORCID iD, so Zenodo can assign a DOI.
+- Version number in the module set to `0.9.1`.
+
 ## 0.9.0 (2026-12-02)
 
 First public pre-release. The module passes static VBA checks, CRLF/ASCII byte verification, and automated release audits; its text helpers were tested outside Outlook, and it has not yet been executed live in Outlook on Windows.

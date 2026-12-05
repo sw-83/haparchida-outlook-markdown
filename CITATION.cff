@@ -1,13 +1,20 @@
 cff-version: 1.2.0
-message: "If you use Outlook to Markdown in your workflow or research tooling, please cite it using the metadata below."
-title: "Outlook to Markdown"
+message: "If you use this software, please cite it using the metadata below."
+title: "haparchida-outlook-markdown"
 type: software
-version: "0.9.0"
-date-released: "2026-12-02"
-license: "MIT"
+version: "0.9.1"
+date-released: "2026-12-05"
+license: MIT
 authors:
-  - alias: "sw-83"
-abstract: "A self-contained, read-only VBA macro for classic Outlook on Windows that exports selected emails into UTF-8 Markdown notes with YAML front matter and Obsidian thread links."
+  - family-names: "Won"
+    given-names: "Sunnam"
+    orcid: "https://orcid.org/0009-0003-9021-196X"
+    alias: "sw-83"
+abstract: >-
+  An Outlook macro that saves the emails you select as Markdown text files,
+  one file per email, with a short header for sender, date, category and
+  attachments. It runs only on your own computer, changes nothing in Outlook,
+  and is made for note apps such as Obsidian.
 keywords:
   - outlook
   - vba
