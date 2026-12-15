@@ -1,18 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
-title: "haparchida-outlook-markdown: Local Outlook-to-Markdown VBA Exporter for AI Workflows"
+title: "haparchida-outlook-markdown: Local Outlook-to-Markdown VBA Exporter"
 type: software
-version: "0.9.1"
-date-released: "2026-12-05"
+version: "0.9.2"
+date-released: "2026-12-15"
 license: MIT
 doi: "10.5281/zenodo.24875145"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24875145"
     description: "Concept DOI: all versions, resolves to the latest version."
-  - type: doi
-    value: "10.5281/zenodo.24875146"
-    description: "Versioned DOI for version 0.9.1."
 authors:
   - family-names: "Won"
     given-names: "Sunnam"

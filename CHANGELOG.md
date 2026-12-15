@@ -4,8 +4,21 @@ All notable changes to this project are documented in this file.
 
 ## Unreleased
 
+## 0.9.2 (2026-12-15)
+
+Documentation release. The macro's behaviour is unchanged; it has still not been run in Outlook on Windows. There is no need to import the module again: only its version number changed.
+
 ### Added
 - Zenodo DOI `10.5281/zenodo.24875145` (all versions) in `CITATION.cff` and as a badge in the README. Version 0.9.1 has the DOI `10.5281/zenodo.24875146`.
+- `docs/how-it-works.md` with a flowchart of the macro's steps (export-folder check, category, deduplication by `Message-ID`, note, write) and the series map; `docs/overview.svg` and `docs/overview.png`, a one-page overview picture.
+- README: new section "The haparchida series" with one map of the `haparchida-*` repositories (this one highlighted) and a table of what outlook-markdown gives to and takes from each of them, including the orchestrator; the README links the new docs page.
+- `docs/test-results.md`: what a series test on the open Duplex Apartment dataset covered (the note format and how cde-json and the orchestrator link the notes) and what it did not (the macro, which needs Outlook for Windows), linked from `docs/reference.md` and the README section "Methodology, Provenance & Privacy".
+- `docs/standards-and-testing.md`: what was tested and what was not, without any claim of conformance.
+- README: a picture of the series analysis page with links to the folders of each repository.
+
+### Changed
+- Version number in the module set to `0.9.2`.
+- README rewritten in the shape shared by all `haparchida-*` repositories: "What it does", "When to use it", and a table "Commands, MCP tools and skills" (task → command → MCP tool → agent-kit skill or agent), then the series map, structure, outputs, quickstart grouped by task, methodology, licence and citation. Longer reference detail moved unchanged to the new `docs/reference.md`.
 
 ## 0.9.1 (2026-12-05)
 
