@@ -1,0 +1,15 @@
+source,target,type,reason
+20260112_090500_Door in axis C_7d0ae9db,thread:t-70b8045137fe,in_thread,same conversation
+20260114_154000_RE_ Door in axis C_a5acab11,thread:t-70b8045137fe,in_thread,same conversation
+20260114_154000_RE_ Door in axis C_a5acab11,20260112_090500_Door in axis C_7d0ae9db,reply_to,in_reply_to
+20260114_154000_RE_ Door in axis C_a5acab11,20260112_090500_Door in axis C_7d0ae9db,quotes,quoted text
+20260114_154000_RE_ Door in axis C_a5acab11,attachment:1878f28abd23,has_attachment,ABC-ARC-ZZ-01-DR-A-0101_P02.pdf
+20260114_154000_RE_ Door in axis C_a5acab11,container:ABC-ARC-ZZ-01-DR-A-0101,names_container,attachment name
+20260114_170500_RE_ Door in axis C_eef38552,thread:t-70b8045137fe,in_thread,same conversation
+20260114_170500_RE_ Door in axis C_eef38552,20260114_154000_RE_ Door in axis C_a5acab11,reply_to,in_reply_to
+20260115_082000_FW_ Door in axis C (ABC-ARC-ZZ-01-DR-A-0101)_9c642d76,thread:t-70b8045137fe,in_thread,same conversation
+20260115_082000_FW_ Door in axis C (ABC-ARC-ZZ-01-DR-A-0101)_9c642d76,20260114_154000_RE_ Door in axis C_a5acab11,forward_of,references
+20260115_082000_FW_ Door in axis C (ABC-ARC-ZZ-01-DR-A-0101)_9c642d76,20260114_154000_RE_ Door in axis C_a5acab11,quotes,quoted text
+20260115_082000_FW_ Door in axis C (ABC-ARC-ZZ-01-DR-A-0101)_9c642d76,container:ABC-ARC-ZZ-01-DR-A-0101,names_container,subject
+20260116_100000_RE_ Coffee machine_3bbc933b,thread:t-8602b0c22204,in_thread,same conversation
+20260116_100000_RE_ Coffee machine_3bbc933b,quoted:H-eb5e5f4a,quotes,"quoted text, mail not in the archive"

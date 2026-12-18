@@ -1,0 +1,60 @@
+{
+ "schema": "haparchida.registry/1",
+ "generated_at": "2026-02-01T08:00:00Z",
+ "entities": [
+  {
+   "key": "container:ABC-ARC-ZZ-01-DR-A-0101",
+   "type": "container",
+   "resolved": {
+    "title": {
+     "value": "Floor plan level 1",
+     "state": "agreed"
+    },
+    "revision": {
+     "value": "P02",
+     "state": "agreed"
+    },
+    "status": {
+     "value": "shared",
+     "state": "agreed"
+    }
+   }
+  },
+  {
+   "key": "revision:ABC-ARC-ZZ-01-DR-A-0101/P01",
+   "type": "revision",
+   "resolved": {
+    "uploaded_at": {
+     "value": "2026-01-08",
+     "state": "agreed"
+    },
+    "status": {
+     "value": "shared",
+     "state": "agreed"
+    },
+    "artifact.filename": {
+     "value": "ABC-ARC-ZZ-01-DR-A-0101_P01.pdf",
+     "state": "agreed"
+    }
+   }
+  },
+  {
+   "key": "revision:ABC-ARC-ZZ-01-DR-A-0101/P02",
+   "type": "revision",
+   "resolved": {
+    "uploaded_at": {
+     "value": "2026-01-14",
+     "state": "agreed"
+    },
+    "status": {
+     "value": "shared",
+     "state": "agreed"
+    },
+    "artifact.filename": {
+     "value": "ABC-ARC-ZZ-01-DR-A-0101_P02.pdf",
+     "state": "agreed"
+    }
+   }
+  }
+ ]
+}

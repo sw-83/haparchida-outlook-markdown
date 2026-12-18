@@ -1,6 +1,11 @@
 # Text files are stored with LF line endings.
 * text=auto
 *.md text eol=lf
+*.py text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.csv text eol=lf
 
 # VBA modules are stored byte for byte with Windows line endings (CRLF).
 # The VBA editor imports LF-only files wrongly, and GitHub's "Download raw file"

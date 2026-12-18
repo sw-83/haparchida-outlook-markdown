@@ -1,10 +1,24 @@
 # Exported or saved mail never belongs in this repository
 *.msg
 *.eml
+*.emlx
+*.mbox
+*.mbx
 *.pst
 *.ost
+*.olm
 _errors.log
 Outlook_Markdown/
+outlook_out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
 
 # Operating system files
 .DS_Store

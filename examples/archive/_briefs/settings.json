@@ -1,0 +1,95 @@
+{
+  "schema": "outlook_markdown.settings/1",
+  "container_pattern": "",
+  "status_words": {
+    "wip": [
+      "draft",
+      "preliminary",
+      "work in progress",
+      "vorabzug",
+      "entwurf",
+      "in bearbeitung",
+      "vorläufig"
+    ],
+    "shared": [
+      "issued for review",
+      "issued for comment",
+      "issued for coordination",
+      "for review",
+      "for comment",
+      "for coordination",
+      "under review",
+      "zur prüfung",
+      "zur freigabe",
+      "zur abstimmung",
+      "zur koordination",
+      "zur durchsicht",
+      "in prüfung"
+    ],
+    "published": [
+      "approved for construction",
+      "issued for construction",
+      "approved",
+      "released",
+      "zur ausführung freigegeben",
+      "freigegeben",
+      "genehmigt",
+      "freigabe erteilt"
+    ],
+    "archived": [
+      "superseded",
+      "withdrawn",
+      "obsolete",
+      "no longer valid",
+      "not valid any more",
+      "out of date",
+      "ersetzt",
+      "ungültig",
+      "nicht mehr gültig",
+      "gilt nicht mehr",
+      "nicht mehr aktuell",
+      "zurückgezogen",
+      "hinfällig",
+      "überholt"
+    ]
+  },
+  "topics": [
+    "design",
+    "coordination",
+    "approval",
+    "defect",
+    "schedule",
+    "cost",
+    "contract",
+    "site",
+    "meeting",
+    "administration",
+    "other"
+  ],
+  "disciplines": [
+    "architecture",
+    "structure",
+    "hvac",
+    "plumbing",
+    "electrical",
+    "fire safety",
+    "landscape",
+    "civil",
+    "client",
+    "other"
+  ],
+  "parties": {
+    "example.com": {
+      "role": "client",
+      "may_approve": true
+    },
+    "example.org": {
+      "role": "architect",
+      "may_approve": false
+    },
+    "example.net": {
+      "role": "contractor",
+      "may_approve": false
+    }
+  }
+}

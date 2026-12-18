@@ -1,0 +1,33 @@
+{
+  "version": "0.11.0",
+  "dry_run": false,
+  "library": {
+    "mails": 5,
+    "threads": 2,
+    "quoted_mails": 1,
+    "chunks": 6,
+    "nodes": 10,
+    "edges": 14
+  },
+  "counts": {
+    "items": 5,
+    "hidden_text": 0,
+    "new": 5,
+    "updated": 0,
+    "notes_written": 5,
+    "hub_copies": 0
+  },
+  "left_out": {},
+  "problems": {},
+  "inputs_failed": [],
+  "links": {
+    "sources": {
+      "none": 2,
+      "in_reply_to": 2,
+      "references": 1
+    },
+    "segments": 3,
+    "segments_matched": 2,
+    "inline_answers": 0
+  }
+}

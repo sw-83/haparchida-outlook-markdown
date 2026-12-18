@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "haparchida-outlook-markdown"
+version = "0.11.0"
+description = "Outlook archives (.pst, .ost, .olm) and mail files (.eml, .mbox) to Markdown notes and search-ready records, locally and read-only"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.10"
+dependencies = [
+    "tzdata; platform_system == 'Windows'",
+]
+
+[project.optional-dependencies]
+pst = ["libpff-python>=20261030"]
+
+[project.scripts]
+outlook-markdown = "outlook_markdown.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["outlook_markdown*"]

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
-title: "haparchida-outlook-markdown: Local Outlook-to-Markdown VBA Exporter"
+title: "haparchida-outlook-markdown: Outlook Archives to Markdown Notes and Search-Ready Records"
 type: software
-version: "0.9.2"
-date-released: "2026-12-15"
+version: "0.11.0"
+date-released: "2026-12-18"
 license: MIT
 doi: "10.5281/zenodo.24875145"
 identifiers:
@@ -16,14 +16,21 @@ authors:
     orcid: "https://orcid.org/0009-0003-9021-196X"
     alias: "sw-83"
 abstract: >-
-  An Outlook macro that saves the emails you select as Markdown text files,
-  one file per email, with a short header for sender, date, category and
-  attachments. It runs only on your own computer, changes nothing in Outlook,
-  and is made for note apps such as Obsidian.
+  Reads an exported Outlook archive (.pst, .ost, .olm) or mail files (.eml,
+  .mbox) without Outlook and writes one Markdown note per email, plus records,
+  text chunks and link tables for search and analysis. It separates new text
+  from quoted earlier mails, links replies and conversations, and reads, with
+  dates, what the mails say about which drawing. It runs only on
+  your own computer and changes nothing in the archive. A macro for classic
+  Outlook on Windows is included as an option.
 keywords:
   - outlook
+  - pst
+  - olm
   - vba
   - markdown
   - obsidian
   - email-export
+  - email-analysis
+  - rag
 repository-code: "https://github.com/sw-83/haparchida-outlook-markdown"

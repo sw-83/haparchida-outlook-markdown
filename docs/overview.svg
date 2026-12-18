@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 952" width="1600" height="952" role="img" aria-labelledby="ttl dsc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="ttl dsc">
 <title id="ttl">haparchida-outlook-markdown at a glance</title>
-<desc id="dsc">You select e-mails in classic Outlook and run the macro. It checks the export folder (never inside a Git repository), asks for a category, names each note by date, time, subject and a CRC-32 of the Message-ID, skips notes that already exist, builds YAML front matter and a body without the quoted history, lists attachments without copying them, and writes one UTF-8 Markdown file per e-mail. In the haparchida series, cde-json links the notes to register containers; haparchida-aec-orchestrator reads them through an adapter.</desc>
+<desc id="dsc">An exported archive (.pst, .ost, .olm) or mail files (.eml, .mbox) are read without changing them. Every mail becomes one neutral record; HTML or RTF is turned into text and hidden text is kept apart; the sender's own words are separated from quoted earlier mails; mails are named by date, subject and a CRC-32 of the Message-ID, duplicates are merged; replies, forwards and conversations are linked; notes, records, chunks and link tables are written. The command brief reads what the mails say about which drawing and writes one dated timeline per drawing, as information for people. A macro for classic Outlook on Windows is optional and writes notes in the same format.</desc>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#495057"/></marker>
 <style>
 text{font-family:"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;fill:#1f2937}
@@ -27,85 +27,115 @@ text{font-family:"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;f
 .ar{stroke:#495057;stroke-width:2;fill:none}
 .aropt{stroke:#495057;stroke-width:1.8;stroke-dasharray:6 4;fill:none}
 </style></defs>
-<rect width="1600" height="952" fill="#ffffff"/>
+<rect width="1600" height="1120" fill="#ffffff"/>
 <text x="40" y="46" class="title">haparchida-outlook-markdown at a glance</text>
-<text x="40" y="74" class="sub">A VBA macro for classic Outlook on Windows that exports selected e-mails into one Markdown note each, read-only and local.</text>
-<rect x="1429.4" y="30" width="24" height="15" rx="3" class="req"/>
-<text x="1461.4" y="43" class="x">always runs</text>
+<text x="40" y="74" class="sub">Reads an exported Outlook archive without Outlook and writes one Markdown note per e-mail, plus records for search and analysis.</text>
+<rect x="1330.4" y="30" width="24" height="15" rx="3" class="opt"/>
+<text x="1362.4" y="43" class="x">only with the option shown</text>
+<rect x="1199.8000000000002" y="30" width="24" height="15" rx="3" class="req"/>
+<text x="1231.8000000000002" y="43" class="x">always runs</text>
 <text x="40" y="118" class="h">INPUT</text>
 <text x="330" y="118" class="h">PIPELINE</text>
 <text x="330" y="134" class="x">runs in this order</text>
 <text x="930" y="118" class="h">OUTPUT</text>
-<text x="930" y="134" class="x">written to &lt;export folder&gt;\&lt;category&gt;\</text>
-<rect x="40" y="156" width="250" height="112" rx="10" class="file"/>
-<text x="54" y="183" class="t">Selected e-mails</text>
-<text x="54" y="204" class="s">in classic Outlook on Windows</text>
-<text x="54" y="224" class="s">one or more, from any folder</text>
-<text x="54" y="244" class="s">read-only: nothing is changed</text>
+<text x="930" y="134" class="x">written to the output folder (never inside a Git repository)</text>
+<rect x="40" y="156" width="250" height="132" rx="10" class="file"/>
+<text x="54" y="183" class="t">Exported archive</text>
+<text x="54" y="204" class="s">.pst / .ost (Windows)</text>
+<text x="54" y="224" class="s">.olm (Legacy Outlook for Mac)</text>
+<text x="54" y="244" class="s">.eml, folder of .eml, .mbox</text>
+<text x="54" y="264" class="s">opened read-only</text>
 <rect x="330" y="156" width="520" height="62" rx="10" class="req"/>
 <circle cx="354" cy="187" r="13" fill="#3b5bdb"/>
 <text x="354" y="192" class="badge" text-anchor="middle">1</text>
-<text x="378" y="182" class="t">Run the macro</text>
-<text x="378" y="203" class="s2">Alt+F8 or a toolbar button, on the e-mails selected in Outlook</text>
-<text x="836" y="182" class="flag" text-anchor="end">ExportSelectedMailsToMarkdown</text>
+<text x="378" y="182" class="t">Read the archive</text>
+<text x="378" y="203" class="s2">damaged, encrypted or too large items are listed with a reason</text>
+<text x="836" y="182" class="flag" text-anchor="end">inspect / convert</text>
 <path d="M590,218 V239" class="ar" marker-end="url(#ah)"/>
 <rect x="330" y="240" width="520" height="62" rx="10" class="req"/>
 <circle cx="354" cy="271" r="13" fill="#3b5bdb"/>
 <text x="354" y="276" class="badge" text-anchor="middle">2</text>
-<text x="378" y="266" class="t">Check the export folder</text>
-<text x="378" y="287" class="s2">default Downloads\Outlook_Markdown; refused if inside a Git repository</text>
-<text x="836" y="266" class="flag" text-anchor="end">SetExportFolder</text>
+<text x="378" y="266" class="t">Turn the body into text</text>
+<text x="378" y="287" class="s2">from HTML, plain text or RTF; hidden text is kept apart and reported</text>
 <path d="M590,302 V323" class="ar" marker-end="url(#ah)"/>
 <rect x="330" y="324" width="520" height="62" rx="10" class="req"/>
 <circle cx="354" cy="355" r="13" fill="#3b5bdb"/>
 <text x="354" y="360" class="badge" text-anchor="middle">3</text>
-<text x="378" y="350" class="t">Choose a category</text>
-<text x="378" y="371" class="s2">a number from the menu; the notes go to &lt;export folder&gt;\&lt;category&gt;\</text>
+<text x="378" y="350" class="t">Separate own and quoted text</text>
+<text x="378" y="371" class="s2">quoted earlier mails are not repeated as new text</text>
+<text x="836" y="350" class="flag" text-anchor="end">--full-body keeps both</text>
 <path d="M590,386 V407" class="ar" marker-end="url(#ah)"/>
 <rect x="330" y="408" width="520" height="62" rx="10" class="req"/>
 <circle cx="354" cy="439" r="13" fill="#3b5bdb"/>
 <text x="354" y="444" class="badge" text-anchor="middle">4</text>
-<text x="378" y="434" class="t">Name and deduplicate</text>
-<text x="378" y="455" class="s2">date, time, subject and a CRC-32 of the Message-ID; existing notes are skipped</text>
+<text x="378" y="434" class="t">Name and merge duplicates</text>
+<text x="378" y="455" class="s2">date, time, subject and the macro's ID (CRC-32 of the Message-ID)</text>
 <path d="M590,470 V491" class="ar" marker-end="url(#ah)"/>
 <rect x="330" y="492" width="520" height="62" rx="10" class="req"/>
 <circle cx="354" cy="523" r="13" fill="#3b5bdb"/>
 <text x="354" y="528" class="badge" text-anchor="middle">5</text>
-<text x="378" y="518" class="t">Build the note</text>
-<text x="378" y="539" class="s2">YAML front matter, body without the quoted history, attachment names and sizes</text>
+<text x="378" y="518" class="t">Link replies and conversations</text>
+<text x="378" y="539" class="s2">by Message-ID, references, conversation index, then quoted text</text>
 <path d="M590,554 V575" class="ar" marker-end="url(#ah)"/>
+<rect x="930" y="492" width="630" height="76" rx="10" class="out"/>
+<text x="944" y="516" class="t">notes/&lt;year&gt;/</text>
+<text x="944" y="536" class="s2">one Markdown note per e-mail, with YAML front matter</text>
+<text x="944" y="554" class="s2">your summary and action_items are kept on every run</text>
+<path d="M850,523 H928" class="ar" marker-end="url(#ah)"/>
 <rect x="330" y="576" width="520" height="62" rx="10" class="req"/>
 <circle cx="354" cy="607" r="13" fill="#3b5bdb"/>
 <text x="354" y="612" class="badge" text-anchor="middle">6</text>
-<text x="378" y="602" class="t">Write UTF-8 Markdown</text>
-<text x="378" y="623" class="s2">one file per e-mail; items that fail are listed in _errors.log</text>
-<rect x="930" y="576" width="630" height="94" rx="10" class="out"/>
-<text x="944" y="600" class="t">&lt;export folder&gt;\&lt;category&gt;\</text>
-<text x="944" y="620" class="s2">YYYYMMDD_HHMMSS_&lt;subject&gt;_&lt;crc32&gt;.md, one note per e-mail</text>
-<text x="944" y="638" class="s2">front matter: subject, from, date, time, category, thread, attachments, tags, ...</text>
-<text x="944" y="656" class="s2">_errors.log in the export folder, only if an item could not be exported</text>
+<text x="378" y="602" class="t">Write records, chunks and links</text>
+<text x="378" y="623" class="s2">one JSON record per e-mail, search-sized text chunks, link tables</text>
+<path d="M590,638 V659" class="ar" marker-end="url(#ah)"/>
+<rect x="930" y="576" width="630" height="76" rx="10" class="out"/>
+<text x="944" y="600" class="t">_library/</text>
+<text x="944" y="620" class="s2">mails.jsonl, threads.jsonl, history.jsonl, chunks.jsonl, catalog.jsonl</text>
+<text x="944" y="638" class="s2">nodes.csv, edges.csv, problems.csv, report.json</text>
 <path d="M850,607 H928" class="ar" marker-end="url(#ah)"/>
+<rect x="330" y="660" width="520" height="62" rx="10" class="opt"/>
+<circle cx="354" cy="691" r="13" fill="#748ffc"/>
+<text x="354" y="696" class="badge" text-anchor="middle">7</text>
+<text x="378" y="686" class="t">Read what is said about a drawing</text>
+<text x="378" y="707" class="s2">fixed rules; on request a model on this computer; no decisions</text>
+<text x="836" y="686" class="flag" text-anchor="end">brief, brief --llm</text>
+<path d="M590,722 V743" class="ar" marker-end="url(#ah)"/>
+<rect x="930" y="660" width="630" height="76" rx="10" class="out"/>
+<text x="944" y="684" class="t">_briefs/</text>
+<text x="944" y="704" class="s2">one dated timeline per drawing, overview, briefs.jsonl</text>
+<text x="944" y="722" class="s2">each line with sender, date and the sentence it comes from</text>
+<path d="M850,691 H928" class="ar" marker-end="url(#ah)"/>
+<rect x="330" y="744" width="520" height="62" rx="10" class="opt"/>
+<circle cx="354" cy="775" r="13" fill="#748ffc"/>
+<text x="354" y="780" class="badge" text-anchor="middle">8</text>
+<text x="378" y="770" class="t">Save attachments, feed the hub</text>
+<text x="378" y="791" class="s2">attachments by SHA-256; notes that name an ISO 19650 container</text>
+<text x="836" y="770" class="flag" text-anchor="end">--attachments save, --hub-dir</text>
+<rect x="930" y="744" width="630" height="58" rx="10" class="out"/>
+<text x="944" y="768" class="t">attachments/ and &lt;project&gt;/raw/mail/</text>
+<text x="944" y="788" class="s2">ready for pdf-markdown, vectorpdf-json and the orchestrator</text>
+<path d="M850,775 H928" class="ar" marker-end="url(#ah)"/>
 <path d="M290,187 H328" class="ar" marker-end="url(#ah)"/>
-<rect x="40" y="716" width="490" height="176" rx="12" class="req"/>
-<text x="58" y="746" class="tb">Read-only and local</text>
-<text x="58" y="778" class="s">• never alters, moves, tags or deletes mail</text>
-<text x="58" y="802" class="s">• lists attachments, never copies them</text>
-<text x="58" y="826" class="s">• no add-ins, DLLs or network calls</text>
-<text x="58" y="850" class="s">• re-runs keep your summary and action_items</text>
-<text x="58" y="874" class="s">• OMD_SelfTest checks the helpers and UTF-8 output</text>
-<rect x="555" y="716" width="490" height="176" rx="12" class="rule"/>
-<text x="573" y="746" class="tb">Privacy</text>
-<text x="573" y="778" class="s">• refuses export folders inside a Git repository</text>
-<text x="573" y="802" class="s">• notes hold names and addresses from the e-mails</text>
-<text x="573" y="826" class="s">• avoid shared drives and public cloud folders</text>
-<text x="573" y="850" class="s">• check your organization's policy before exporting</text>
-<rect x="1070" y="716" width="490" height="176" rx="12" class="req"/>
-<text x="1088" y="746" class="tb">In the haparchida series</text>
-<text x="1544" y="746" class="x" text-anchor="end">hub adapter</text>
-<text x="1088" y="778" class="s">• notes read by haparchida-aec-orchestrator through its</text>
-<text x="1102" y="802" class="s">hub adapter and linked to CDE containers</text>
-<text x="1088" y="826" class="s">• cde-json also links notes by attachment or subject ID</text>
-<text x="1088" y="850" class="s">• attachments you save can be converted with pdf-markdown</text>
-<text x="1102" y="874" class="s">or vectorpdf-json</text>
-<text x="40" y="926" class="x">Requires classic Outlook on Windows (VBA). Version 0.9.2 has not been run in Outlook yet; run OMD_SelfTest first. MIT licence.</text>
+<rect x="40" y="884" width="490" height="176" rx="12" class="req"/>
+<text x="58" y="914" class="tb">Read-only and local</text>
+<text x="58" y="946" class="s">• opens only the files you name, changes none</text>
+<text x="58" y="970" class="s">• no Outlook, no network calls, AI only if you want it</text>
+<text x="58" y="994" class="s">• .pst and .ost need one library (libpff)</text>
+<text x="58" y="1018" class="s">• password-protected files are refused</text>
+<text x="58" y="1042" class="s">• audit checks an output folder</text>
+<rect x="555" y="884" width="490" height="176" rx="12" class="rule"/>
+<text x="573" y="914" class="tb">Privacy</text>
+<text x="573" y="946" class="s">• refuses output folders inside a Git repository</text>
+<text x="573" y="970" class="s">• notes and records hold personal data from the mails</text>
+<text x="573" y="994" class="s">• inspect shows counts, no names, subjects or text</text>
+<text x="573" y="1018" class="s">• check your organization's policy before exporting</text>
+<rect x="1070" y="884" width="490" height="176" rx="12" class="req"/>
+<text x="1088" y="914" class="tb">In the haparchida series</text>
+<text x="1544" y="914" class="x" text-anchor="end">hub adapter</text>
+<text x="1088" y="946" class="s">• the orchestrator links notes to CDE containers</text>
+<text x="1088" y="970" class="s">• and shows mail briefs beside its questions</text>
+<text x="1088" y="994" class="s">• cde-json links notes by attachment or subject ID</text>
+<text x="1088" y="1018" class="s">• attachments: same doc_id as in pdf-markdown</text>
+<text x="1088" y="1042" class="s">• optional macro for classic Outlook in macro/</text>
+<text x="40" y="1094" class="x">Python 3.10 or newer. Version 0.11.0, tested on macOS with public sample archives and invented mails. The macro has not been run in Outlook yet. MIT licence.</text>
 </svg>
